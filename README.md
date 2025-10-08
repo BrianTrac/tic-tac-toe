@@ -1,6 +1,110 @@
-# Getting Started with Create React App
+# 🕹️ React Tic-Tac-Toe Game
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple yet feature-rich Tic-Tac-Toe game built with React.js (JSX).
+Supports two-player offline mode and includes advanced gameplay features such as move history, move sorting, and win highlighting.
+
+## 🚀 Live Demo
+
+👉 https://BrianTrac.github.io/tic-tac-toe
+
+(Replace with your actual GitHub Pages link)
+
+## 📋 Features
+
+✅ **Dynamic Board Rendering** – The board is generated using loops instead of hardcoding squares.  
+✅ **Move History** – Each move is recorded, showing the move number and board position (row, col).  
+✅ **Highlight Winner** – When a player wins, the 3 winning squares are highlighted.  
+✅ **Draw Detection** – Displays "Draw!" when no one wins.  
+✅ **Move Sorting** – Toggle move list order between ascending and descending.  
+✅ **Current Move Label** – Instead of a button, the current move shows "You are at move #…".  
+✅ **Offline Two-Player Mode** – Play locally on one screen (AI and online coming later).  
+✅ **Responsive Design** – Optimized for both desktop and mobile devices.
+
+## 🧠 Technologies Used
+
+- **React.js** – UI rendering and component logic
+- **JavaScript (ES6+)** – Game logic and state management
+- **HTML5 / CSS3** – Layout and design with modern styling
+- **GitHub Pages** – Hosting and deployment
+
+## 🛠️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/BrianTrac/tic-tac-toe.git
+
+cd tic-tac-toe
+```
+
+### 2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+### 3️⃣ Start the development server
+
+```bash
+npm start
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+
+## 🌍 Deployment to GitHub Pages
+
+### 1️⃣ Build and deploy the app
+
+```bash
+npm run deploy
+```
+
+### 2️⃣ Visit your live site
+
+https://BrianTrac.github.io/tic-tac-toe
+
+## 🧩 Project Structure
+
+```
+tic-tac-toe/
+│
+├── public/
+│   └── index.html              # Base HTML template
+│
+├── src/
+│   ├── TicTacToe.jsx           # Main game logic
+│   ├── index.jsx               # App entry point
+│   └── index.css               # Styles
+│
+├── package.json                # Project config & deploy scripts
+└── README.md                   # Documentation
+```
+
+## 🎮 How to Play
+
+1. **Start the Game** – The game begins with Player X's turn
+2. **Make a Move** – Click on any empty square to place your mark
+3. **Win Condition** – Get 3 marks in a row (horizontal, vertical, or diagonal)
+4. **View History** – See all previous moves in the right panel
+5. **Time Travel** – Click on any move in the history to go back to that state
+6. **Sort Moves** – Toggle between ascending and descending move order
+
+## 🧮 Future Enhancements
+
+🚧 Coming soon in later versions:
+
+- **Single-player mode** with AI opponent
+- **Online multiplayer** with lobby/rooms
+- **Custom board size** (4x4, 5x5)
+- **Player name input** and score tracking
+- **Sound effects** and animations
+- **Dark mode** theme toggle
+
+## 📜 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
 
 ## Available Scripts
 
@@ -44,27 +148,3 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
